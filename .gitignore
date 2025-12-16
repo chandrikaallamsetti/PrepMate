@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# Backend environment file
+backend/.env
+
+# Logs
+*.log

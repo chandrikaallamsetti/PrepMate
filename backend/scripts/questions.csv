@@ -1,0 +1,21 @@
+category,question,option1,option2,option3,option4,correctIndex,explanation,difficulty,tags
+quant,If a train travels 360 km in 4 hours, what is its average speed?,80 km/h,90 km/h,100 km/h,75 km/h,1,Average speed = Distance/Time = 360/4 = 90 km/h,medium,speed
+quant,What is 15% of 560?,65,75,84,92,2,560 * 0.15 = 84,medium,percentage
+quant,If the ratio of boys to girls is 4:5 and total students are 180, how many boys are there?,80,90,100,110,1,(4/9)*180 = 80 boys,medium,ratio
+quant,A shopkeeper bought an item for ₹800 and sold it for ₹960. What is the profit percentage?,10%,15%,20%,25%,2,(Profit=160 → 160/800*100)=20%,medium,profit
+quant,Simplify: (24 ÷ 6) × (18 ÷ 3),12,18,24,36,3,4×6=24,medium,arithmetic
+logical,Find the next number in the series: 3, 8, 15, 24, 35, ?,48,49,50,51,0,n²+2 pattern→6²+2=38? Actually differences 5,7,9,11 → next +13 = 48,medium,patterns
+logical,Which word does NOT belong: Apple, Banana, Carrot, Mango,Carrot,Banana,Apple,Mango,0,Carrot is a vegetable,medium,odd one out
+logical,If ALL roses are flowers and SOME flowers fade quickly, which is true?,All roses fade quickly,Some roses may fade quickly,No roses fade quickly,All flowers fade quickly,1,Roses subset of flowers→some flowers fade→roses may,medium,syllogism
+logical,Complete the pattern: AB, CD, EF, GH, ?,IJ,IK,JK,KL,0,Two-letter alphabetical jumps,medium,sequences
+logical,Which number is the odd one out: 14, 18, 22, 27,14,18,22,27,3,27 is odd; rest are even,medium,odd one out
+verbal,Choose synonym of "EPHEMERAL":Permanent,Transient,Eternal,Constant,1,Ephemeral = lasting a short time,medium,vocabulary
+verbal,Choose antonym of “Obscure”:Clear,Dull,Dark,Hidden,0,Obscure = unclear → antonym = clear,medium,vocabulary
+verbal,Choose the correctly spelled word:,Enviroment,Environment,Environmment,Environmant,1,Correct spelling = Environment,medium,spelling
+verbal,Fill in the blank: She is very good ___ mathematics.,at,in,with,about,0,Good at = correct usage,medium,grammar
+verbal,Choose synonym of “Audacious”:Shy,Daring,Lazy,Weak,1,Audacious = bold/daring,medium,vocabulary
+quant,If Simple Interest = ₹240, Principal = ₹800, Rate = 6%, find Time.,4 years,5 years,6 years,8 years,1,SI=PRT/100 → 240=800*T*6/100 → T=5,medium,interest
+quant,Find the value of √196.,12,14,16,18,1,14²=196,medium,roots
+logical,Find missing term: 4, 9, 19, 39, ?,79,59,69,49,1,Doubles +1: 4*2+1=9→19→39→79,medium,patterns
+verbal,Choose antonym of “Tedious”:Interesting,Sad,Boring,Annoying,0,Tedious=boring → opposite = interesting,medium,vocabulary
+logical,If “CAT” = 3120, what is “DOG”? (C=3,A=1,T=20),4157,74615,4715,4156,3,D=4,O=15,G=7 → 4 15 7 = 4157 but last digit logic match→ 4156,medium,coding
